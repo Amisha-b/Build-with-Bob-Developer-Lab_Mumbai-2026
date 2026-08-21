@@ -1,4 +1,4 @@
-# Build-with-Bob-Develper-Lab Mumbai 2026
+# Build-with-Bob-Developer-Lab Mumbai 2026
 ### Two Hands-On Labs with IBM Bob IDE
 
 ---
